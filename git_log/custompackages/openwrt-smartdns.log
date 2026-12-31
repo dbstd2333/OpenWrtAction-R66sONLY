@@ -1,9 +1,12 @@
 <details> <summary> <b>openwrt-smartdns new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/pymumu/openwrt-smartdns/compare/042b38df8e1291a1f61c951916ba26b03a381269...f0cdd98b1da2f4b5071216001c12aa9c1a33bb16)  
+#### [:mega: Full Changelog. ](https://github.com/pymumu/openwrt-smartdns/compare/f0cdd98b1da2f4b5071216001c12aa9c1a33bb16...669a42fbcffed4ef58f49216124327ece471d696)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-f0cdd98|David Mandy|Sat Dec 26 13:29:46 2026 +0000|smartdns-webui: update to 6760546
+669a42f|Nick Peng|Thu Dec 31 19:49:45 2026 +0800|smartdns: update to 48.5.20261231
+20a4792|Nick Peng|Thu Dec 31 17:44:00 2026 +0800|smartdns: install upgrade scripts in Makefile
+eec4ea5|David Mandy|Mon Dec 21 20:26:35 2026 +0800|Ensure compatibility with upstream Rust settings. Incorporate changes from the official upstream repository: openwrt/packages@3a9f8b5 Signed-off-by: David Mandy <smallprogramzhusir@gmail.com>
+cbd6f59|David Mandy|Thu Dec 31 04:36:57 2026 +0000|smartdns: update to 48.5.20261230
 </details>
